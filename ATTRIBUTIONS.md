@@ -10,12 +10,12 @@ The watercolour stickers are original project artwork (see below).
 Each file was downloaded from Wikimedia Commons, centre-cropped to 760×570
 and converted to WebP. Licence and author are as recorded in the Commons
 file metadata at download time (W4 additions 2026-12-28; W5 replacements
-2026-12-28).
+2026-12-28; W6 Kopi swap 2026-12-28).
 
 | Used as | Commons file | Author | Licence |
 |---|---|---|---|
-| Kopi clear portrait / hero (`kopi_clear.webp`, also served as `kopi_initial.webp`) | [Black-german-shepherd-29944091920.jpg](https://commons.wikimedia.org/wiki/File:Black-german-shepherd-29944091920.jpg) | Yama Zsuzsanna Márkus | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
-| Kopi initial dim workbench photo (`kopi_dim_v5.webp`) | Derived from the Kopi clear portrait above by Gaussian blur + darkening (same dog, before/after demo) | Yama Zsuzsanna Márkus (original) | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
+| Kopi clear portrait / hero (`kopi_clear.webp`, also served as `kopi_initial.webp`) | [Curious black stray dog looking up at the camera (51170247554).jpg](https://commons.wikimedia.org/wiki/File:Curious_black_stray_dog_looking_up_at_the_camera_(51170247554).jpg) | Ivan Radic | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| Kopi initial dim workbench photo (`kopi_dim_v6.webp`) | Derived from the Kopi clear portrait above by Gaussian blur + darkening (same dog, before/after demo) | Ivan Radic (original) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | Milo (`milo_cat.webp`) | [Calico cat, Lebanon 4.jpg](https://commons.wikimedia.org/wiki/File:Calico_cat,_Lebanon_4.jpg) | ولاء | Public domain |
 | Bintang (`bintang_dog.webp`) | [Dog-2726486 1280.jpg](https://commons.wikimedia.org/wiki/File:Dog-2726486_1280.jpg) | Leo_65 | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 | Ciku (`ciku_dog.webp`) | [Dog for Senior Dog Food Diet Wikipedia Page.jpg](https://commons.wikimedia.org/wiki/File:Dog_for_Senior_Dog_Food_Diet_Wikipedia_Page.jpg) | Leo_65 | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
