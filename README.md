@@ -35,8 +35,10 @@ their next ringgit. Free for shelters, 0% platform cut, no login.
    `PETFINDER_DATA_DIR` at them. Do not commit the raw data.
 
 Headline locked numbers: OOF AUC 0.682 locally (Kaggle CPU rerun ≈0.675 due
-to library/fold differences, disclosed in the notebook), Platt ECE 0.022,
-browser model 246 KB gzip, ~$0 per 1,000 users on Cloudflare Workers + D1.
+to library/fold differences, disclosed in the notebook), group-aware Platt
+Brier 0.2261 / ECE 0.0175, browser model 246KB gzip, Python/JS max error
+1.11e-16 on 100 samples, Kopi Long-Wait Risk 73% with Campaign Readiness
+52 → 64 → 88 live-measured, ~$0 per 1,000 users on Cloudflare Workers + D1.
 
 Payments, monthly giving and DuitNow posters in the live demo are simulated;
 no real money moves.
