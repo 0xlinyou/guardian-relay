@@ -1,10 +1,9 @@
 # Guardian Relay — Reproducible Modelling Notebook
 
 `guardian-relay-repro.ipynb` is the public, one-click reproduction notebook for the
-PetFinder.my AI Fur Good entry (Guardian Relay). It is **not yet published to Kaggle**
-— local staging only, pending owner approval. Cell outputs are retained from a
-full local Run All (500 trees, not QUICK) and cross-checked on a private
-Kaggle CPU kernel with the two official sources attached.
+PetFinder.my AI Fur Good entry (Guardian Relay). Published at https://www.kaggle.com/code/xiegeorge/guardian-relay-repro
+(Kaggle CPU Run All complete, AUC 0.6747; local locked reference 0.682 —
+library-version fold differences, conclusions unchanged).
 
 ## Contents
 
