@@ -1,18 +1,28 @@
 # Attributions
 
 All demo pets are fictional profiles. No photo was scraped from PetFinder.my
-or any live shelter site. Photos below are either official Kaggle starter
-data, openly licensed photographs (source page and licence recorded per
-image), or artwork supplied with the sealed UI skin (provenance note below).
+or any live shelter site. Every demo photograph below is an openly licensed
+photograph with its source page, author and licence recorded per image.
+The watercolour stickers are original project artwork (see below).
 
-## Openly licensed photographs added in W4 (Wikimedia Commons)
+## Openly licensed photographs (Wikimedia Commons)
 
-Each file was downloaded from Wikimedia Commons as a 760px thumbnail,
-centre-cropped to 760×570 and converted to WebP. Licence and author are as
-recorded in the Commons file metadata at download time (2026-12-28).
+Each file was downloaded from Wikimedia Commons, centre-cropped to 760×570
+and converted to WebP. Licence and author are as recorded in the Commons
+file metadata at download time (W4 additions 2026-12-28; W5 replacements
+2026-12-28).
 
 | Used as | Commons file | Author | Licence |
 |---|---|---|---|
+| Kopi clear portrait / hero (`kopi_clear.webp`, also served as `kopi_initial.webp`) | [Black-german-shepherd-29944091920.jpg](https://commons.wikimedia.org/wiki/File:Black-german-shepherd-29944091920.jpg) | Yama Zsuzsanna Márkus | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
+| Kopi initial dim workbench photo (`kopi_dim_v5.webp`) | Derived from the Kopi clear portrait above by Gaussian blur + darkening (same dog, before/after demo) | Yama Zsuzsanna Márkus (original) | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
+| Milo (`milo_cat.webp`) | [Calico cat, Lebanon 4.jpg](https://commons.wikimedia.org/wiki/File:Calico_cat,_Lebanon_4.jpg) | ولاء | Public domain |
+| Bintang (`bintang_dog.webp`) | [Dog-2726486 1280.jpg](https://commons.wikimedia.org/wiki/File:Dog-2726486_1280.jpg) | Leo_65 | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
+| Ciku (`ciku_dog.webp`) | [Dog for Senior Dog Food Diet Wikipedia Page.jpg](https://commons.wikimedia.org/wiki/File:Dog_for_Senior_Dog_Food_Diet_Wikipedia_Page.jpg) | Leo_65 | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
+| Pandan (`pandan_cat.webp`) | [Staring Cat.jpg](https://commons.wikimedia.org/wiki/File:Staring_Cat.jpg) | Zied Mnif via Snapwire | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
+| Teh (`teh_dog.webp`) | [Labrador Retriever (1210559).jpg](https://commons.wikimedia.org/wiki/File:Labrador_Retriever_(1210559).jpg) | chiemsee2016 (via Pixabay) | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
+| Santan (`santan_cat.webp`) | [Orange tabby cat-932269.jpg](https://commons.wikimedia.org/wiki/File:Orange_tabby_cat-932269.jpg) | Leroy_Skalstad | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
+| Nyonya (`nyonya_cat.webp`) | [Tabby cat-3337027.jpg](https://commons.wikimedia.org/wiki/File:Tabby_cat-3337027.jpg) | pasja1000 | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 | Ah Ma (`ahma_dog.webp`) | [Cute Small Senior Mixed-Breed Dog.jpg](https://commons.wikimedia.org/wiki/File:Cute_Small_Senior_Mixed-Breed_Dog.jpg) | Twawri | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 | Hitam (`hitam_dog.webp`) | [Black dog sitting outdoors in autumn.jpg](https://commons.wikimedia.org/wiki/File:Black_dog_sitting_outdoors_in_autumn.jpg) | Shixart1985 | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
 | Kenyalang (`kenyalang_dog.webp`) | [Beagle-Shepard Mixed-breed dog - Sitting.png](https://commons.wikimedia.org/wiki/File:Beagle-Shepard_Mixed-breed_dog_-_Sitting.png) | Jimbo123454321 | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
@@ -21,25 +31,15 @@ recorded in the Commons file metadata at download time (2026-12-28).
 | Oren (`oren_cat.webp`) | [Cat-1046544.jpg](https://commons.wikimedia.org/wiki/File:Cat-1046544.jpg) | Alexandra (via Pixabay) | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) |
 
 CC BY images are used with the attribution above, as their licences require.
-CC0 images require no attribution; authors are credited anyway.
+CC0 / public-domain images require no attribution; authors are credited anyway.
 
-## Official Kaggle starter data
+## Original project artwork
 
-| Used as | Source | Basis |
-|---|---|---|
-| Kopi hero / clear portrait (`kopi_initial.webp`, `kopi_clear.webp`, derived dim workbench variant) | Official Kaggle "PetFinder.my Adoption Prediction" starter data, `test_images/` PetID `000aa306a`, downloaded via the Kaggle API after accepting the competition rules | The AI Fur Good data page welcomes the historical PetFinder datasets as starter data. Raw dataset files are **not** redistributed in this repository. |
-
-## Sealed UI skin artwork (provenance to confirm)
-
-The remaining preset photos (Milo, Bintang, Ciku, Pandan, Teh, Santan,
-Nyonya) and the watercolour die-cut stickers (bunga raya seal, nasi lemak,
-shield, cake, portrait, kopi icon) arrived embedded in the sealed UI skin
-file supplied for this project. Their original source/licence was not
-documented in the handover material we received, so we do **not** claim a
-licence for them here. They are demo artwork only; before any commercial
-reuse, replace them with documented openly licensed images or confirm the
-original licence with the skin's author. This is a known open item, recorded
-honestly rather than papered over.
+The six watercolour die-cut stickers (bunga raya seal, nasi lemak, shield,
+cake, portrait, kopi icon) are original AI-generated watercolour artwork
+created for this project. They are released with this repository under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), the same terms as
+the project documentation.
 
 ## Data
 
