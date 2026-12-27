@@ -1,0 +1,32 @@
+name: Live health check
+# Keepalive patrol for the judging window (through May 2027): verifies the
+# Worker, D1 and static model asset stay up on the free tier. A failed run
+# emails the repo owner (GitHub default notification) — that is the alert.
+on:
+  schedule:
+    - cron: "17 */6 * * *" # every 6 hours, low frequency
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Worker + D1 health endpoint
+        run: |
+          body=$(curl -fsS --max-time 30 https://ai-fur-good.ai-fur-good.workers.dev/api/health)
+          echo "$body"
+          echo "$body" | grep -q '"ok":true'
+          echo "$body" | grep -q '"db":"ok"'
+      - name: Homepage serves
+        run: curl -fsS --max-time 30 https://ai-fur-good.ai-fur-good.workers.dev/ | grep -qi "Guardian Relay"
+      - name: Browser model asset serves (246KB gzip)
+        run: |
+          size=$(curl -fsS --max-time 30 -o /dev/null -w '%{size_download}' https://ai-fur-good.ai-fur-good.workers.dev/assets/model.json.gz)
+          echo "model.json.gz bytes: $size"
+          test "$size" -gt 100000
+      - name: Relay chain API (read-only)
+        run: |
+          body=$(curl -fsS --max-time 30 "https://ai-fur-good.ai-fur-good.workers.dev/api/relay-chain?petId=kopi&baseRaised=115&goal=300&baseRelays=12")
+          echo "$body" | grep -q '"ok":true'
