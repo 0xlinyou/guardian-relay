@@ -10,10 +10,11 @@ library-version fold differences, conclusions unchanged).
 1. EDA highlights (no labelled starter set; long-wait target `AdoptionSpeed >= 3`,
    49.73% positive; confounding and fairness baselines)
 2. Long-Wait Risk LightGBM with `StratifiedGroupKFold(RescuerID)` (no rescuer
-   leakage) + nested Platt calibration — reference AUC 0.682, ECE 0.055 → 0.022
+   leakage) + nested group-aware multivariate Platt calibration (`[logit, is_dog, is_mixed_breed]`) — reference AUC 0.682, Brier 0.2261, ECE 0.053 → 0.0175
 3. Group calibration / fairness for both raw and Platt-calibrated (`oof_cal`)
-   probabilities — raw breed/coat bias <1 pp, global Platt re-opens ≈3 pp for
-   Mixed Breed (disclosed trade-off) — plus largest-rescuer (459 rows) and
+   probabilities — raw breed/coat bias <1 pp; global Platt re-opened −3.2 pp for
+   Mixed Breed / −2.1 pp Dogs, shipped group-aware Platt pulls both inside
+   ±1 pp (+0.72 / −0.30 pp), all large groups ≤±1.5 pp — plus largest-rescuer (459 rows) and
    `Health=3` (n=34) disclosed boundaries
 4. Five-class auxiliary line: QWK 0.310 but LogLoss 1.471 worse than prior 1.465 —
    raw probabilities never displayed
