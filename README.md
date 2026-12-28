@@ -8,6 +8,7 @@ their next ringgit. Free for shelters, 0% platform cut, no login.
   https://ai-fur-good.ai-fur-good.workers.dev
 - **Public reproduction notebook** (Kaggle, CPU Run All):
   https://www.kaggle.com/code/xiegeorge/guardian-relay-repro
+- **Demo video** (2:53, EN/BM/中文 subtitles): https://youtu.be/C89WctWLxLk
 - **Competition**: PetFinder.my — AI Fur Good (Kaggle)
 
 ## What is in this repository
@@ -19,7 +20,7 @@ their next ringgit. Free for shelters, 0% platform cut, no login.
   vs std 20.59, +0.0034 AUC — visual ONNX cut in favour of a browser Canvas
   photo check). Raw datasets are referenced from official Kaggle sources at
   run time and are **never redistributed here**.
-- `WRITEUP.md` — competition writeup draft (≤1,500 words).
+- `WRITEUP.md` — competition writeup (≤1,500 words).
 - `NOTEBOOK.md` — notebook notes and expected outputs.
 - `consistency-check/` — browser JS inference + Python/JS probability
   consistency check (max error ~1e-16 on 100 samples).
@@ -38,7 +39,7 @@ Headline locked numbers: OOF AUC 0.682 locally (Kaggle CPU rerun ≈0.675 due
 to library/fold differences, disclosed in the notebook), group-aware Platt
 Brier 0.2261 / ECE 0.0175, browser model 246KB gzip, Python/JS max error
 1.11e-16 on 100 samples, Kopi Long-Wait Risk 73% with Campaign Readiness
-52 → 64 → 88 live-measured, ~$0 per 1,000 users on Cloudflare Workers + D1.
+51 → 64 → 88 live-measured, ~$0 per 1,000 users on Cloudflare Workers + D1.
 
 Payments, monthly giving and DuitNow posters in the live demo are simulated;
 no real money moves.
